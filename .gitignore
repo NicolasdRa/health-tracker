@@ -1,0 +1,20 @@
+node_modules
+dist
+.output
+.vinxi
+.DS_Store
+*.log
+
+# Local database & user PDFs (contain personal health data)
+data/
+*.db
+*.db-journal
+*.sqlite
+*.sqlite-journal
+
+.env
+.env.local
+
+# Local dev artifacts
+.playwright-mcp/
+.claude/settings.local.json

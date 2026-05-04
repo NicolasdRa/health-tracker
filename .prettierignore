@@ -1,0 +1,8 @@
+node_modules
+.vinxi
+.output
+dist
+build
+data
+pnpm-lock.yaml
+src/db/migrations
