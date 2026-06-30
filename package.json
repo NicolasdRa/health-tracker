@@ -3,10 +3,12 @@
   "version": "0.1.0",
   "private": true,
   "type": "module",
+  "packageManager": "pnpm@11.9.0",
   "scripts": {
-    "dev": "vinxi dev",
-    "build": "vinxi build",
-    "start": "vinxi start",
+    "preinstall": "npx -y only-allow pnpm",
+    "dev": "vite dev",
+    "build": "vite build",
+    "start": "vite preview",
     "typecheck": "tsc --noEmit",
     "db:generate": "drizzle-kit generate",
     "db:migrate": "tsx src/db/migrate.ts",
@@ -19,12 +21,13 @@
   },
   "dependencies": {
     "@solidjs/meta": "^0.29.4",
-    "@solidjs/router": "^0.15.3",
-    "@solidjs/start": "^1.1.0",
+    "@solidjs/router": "^0.15.4",
+    "@solidjs/start": "2.0.0-alpha.3",
     "better-sqlite3": "^11.7.0",
     "drizzle-orm": "^0.38.3",
-    "solid-js": "^1.9.4",
-    "vinxi": "^0.5.1",
+    "nitro": "3.0.1-alpha.2",
+    "solid-js": "^1.9.11",
+    "vite": "^7.3.1",
     "zod": "^3.24.1"
   },
   "devDependencies": {
@@ -42,6 +45,7 @@
     "typescript-eslint": "^8.59.2"
   },
   "engines": {
-    "node": ">=20"
+    "node": ">=22",
+    "pnpm": ">=10"
   }
 }

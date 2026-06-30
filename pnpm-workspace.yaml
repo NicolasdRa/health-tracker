@@ -1,0 +1,6 @@
+# Which dependencies may run install/build scripts (pnpm blocks these by default).
+# better-sqlite3 is a native module and must compile; the others work prebuilt.
+allowBuilds:
+  '@parcel/watcher': false
+  better-sqlite3: true
+  esbuild: false
